@@ -86,11 +86,6 @@
           "url": "https://venti.live/evento/mushroom-nye-2027-the-first-sun/alancuba"
         },
         {
-          "id": "guy-j-autodromo",
-          "label": "GUY J AUTODROMO",
-          "url": "https://venti.live/evento/guy-j-aut-dromo-de-buenos-aires/alancuba"
-        },
-        {
           "id": "chinito-nye",
           "label": "CHINITO NYE",
           "url": "https://passify.link/invitacion/1580L8TZA9"
@@ -115,6 +110,11 @@
           "id": "comunicadoras-guy-mantzur-anonuevo",
           "label": "GUY MANTZUR AÑO NUEVO",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSdAinXAxWoyDsg18BxOx77KiNfWYUoRAhWu1c_Rr_LAK3D77Q/viewform?usp=publish-editor"
+        },
+        {
+          "id": "invitaciones-unisex-mujer-enerocostanera",
+          "label": "ENERO COSTANERA - 19 DICIEMBRE",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf0tbpizxuwefQ7sB1vvaPiVHg9HS7K1MAbzENHOxrtQxUxzA/viewform?usp=publish-editor"
         }
       ]
     }
